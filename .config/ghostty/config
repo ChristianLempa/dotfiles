@@ -2,7 +2,13 @@ window-padding-x = 8
 window-padding-y = 8
 window-save-state = always
 
-font-family = FiraCode Nerd Font
+font-family = OpenMono Nerd
+font-feature = cv01
+font-feature = cv04
+
+# No ligatures:
+# font-feature = -calt
+
 font-size = 16
 theme = dark:xcad2k-dark, light:xcad2k-light
 

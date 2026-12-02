@@ -12,9 +12,9 @@ This Repository **Dotfiles** contain my personal config files. Here you'll find 
 
 I created them as free resources to be used in your specific use cases. If you're searching for detailed, in-depth tutorials on some tools or technologies, check out my [YouTube Channel](https://www.youtube.com/@christianlempa).
 
-## Terminal and Application Icons with Nerd-Fonts
+## macOS bootstrap
 
-To display icons in terminal or applications Fonts, I'm using [Nerd-Fonts](https://www.nerdfonts.com). I'm currently using the **Hack Nerd Font Mono** in terminal applications, and **Hack Nerd Font** in applications.
+With [Homebrew](https://brew.sh/) on your `PATH`, run `yadm bootstrap` to install the packages in [`~/.config/yadm/Brewfile`](.config/yadm/Brewfile). It doesn't remove apps or install fonts. Packer and Terraform are optional: if you need them, install them separately after reviewing the `hashicorp/tap` formulae.
 
 ## xcad2k themes
 
@@ -30,7 +30,7 @@ Inset sections can borrow the canvas shade for separation without lifting the wh
 
 After pulling the dotfiles with yadm:
 
-- **Ghostty:** The tracked config selects `xcad2k-light` or `xcad2k-dark` based on system appearance. Reload Ghostty's config after pulling.
+- **Ghostty:** The tracked config selects `xcad2k-light` or `xcad2k-dark` based on system appearance. Install [OpenMono Nerd](https://github.com/anomalyco/openmono#openmono-nerd) separately if you want the configured font, then reload Ghostty's config.
 - **Zed:** Open the theme selector and choose `xcad2k Light` or `xcad2k Dark`. To use both automatically, set `"theme": { "mode": "system", "light": "xcad2k Light", "dark": "xcad2k Dark" }` in your Zed settings.
 - **Obsidian:** Run `~/.config/obsidian/install-xcad2k /path/to/your/vault`, then choose `xcad2k` under **Settings > Appearance > Themes**. The single theme package supports both base color schemes. Rerun the installer after pulling theme updates.
 - **Orca:** Run `orca plugin install ~/.orca/plugins/xcad2k`. Under **Settings > Appearance**, select `xcad2k Light` and `xcad2k Dark` for the matching app and terminal modes. Leave both editor themes on **Same as app theme** to use xcad2k syntax colors. Rerun the install command after pulling plugin updates.
