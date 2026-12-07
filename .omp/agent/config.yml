@@ -26,3 +26,5 @@ memory:
   backend: mnemopi
 mnemopi:
   scoping: per-project
+statusLine:
+  sessionAccent: false
