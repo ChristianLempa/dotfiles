@@ -1,7 +1,7 @@
 symbolPreset: nerd
 theme:
-  dark: titanium
-  light: light
+  dark: xcad2k-dark
+  light: xcad2k-light
 setupVersion: 3
 modelRoles:
   default: openai-codex/gpt-6.2-sol:low
