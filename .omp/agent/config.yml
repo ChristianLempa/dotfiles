@@ -21,3 +21,8 @@ commands:
 
 tools:
   approvalMode: yolo
+
+memory:
+  backend: mnemopi
+mnemopi:
+  scoping: per-project
