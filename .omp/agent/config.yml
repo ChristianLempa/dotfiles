@@ -1,0 +1,20 @@
+symbolPreset: nerd
+theme:
+  dark: titanium
+  light: light
+setupVersion: 3
+modelRoles:
+  default: openai-codex/gpt-6.2-sol:low
+composer:
+  shape: band
+update:
+  auto: true
+skills:
+  enableAgentsUser: true
+  enableAgentsProject: true
+  enablePiUser: false
+  enablePiProject: false
+  enableClaudeProject: false
+commands:
+  enableClaudeProject: false
+  enableOpencodeProject: false
