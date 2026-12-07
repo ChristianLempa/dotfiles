@@ -10,6 +10,7 @@
     "yellow": "#F0CB7B",
     "blue": "#8CADFF",
     "magenta": "#E5A2FF",
+    "violet": "#C4A5FF",
     "cyan": "#73D7FF",
     "brightMagenta": "#F0C1FF",
     "brightCyan": "#9AE6FF",
@@ -33,13 +34,13 @@
     "customMessageBg": "panel",
     "customMessageText": "foreground",
     "customMessageLabel": "magenta",
-    "toolPendingBg": "panel",
+    "toolPendingBg": "",
     "toolSuccessBg": "",
-    "toolErrorBg": "#302326",
+    "toolErrorBg": "",
     "toolTitle": "foreground",
     "toolOutput": "foreground",
-    "mdHeading": "yellow",
-    "mdLink": "blue",
+    "mdHeading": "violet",
+    "mdLink": "cyan",
     "mdLinkUrl": "dim",
     "mdCode": "green",
     "mdCodeBlock": "foreground",
@@ -89,8 +90,8 @@
     "background": "#171717",
     "foreground": "#F1F1F1",
     "ansi": [
-      "#A09AA9", "#FFA0AA", "#93D6AE", "#F0CB7B", "#8CADFF", "#E5A2FF", "#73D7FF", "#F1F1F1",
-      "#B9B2C3", "#FFC1C8", "#B5ECCB", "#FFE2A4", "#B1C8FF", "#F0C1FF", "#9AE6FF", "#FFFFFF"
+      "#A09AA9", "#FFA0AA", "#93D6AE", "#C4A5FF", "#8CADFF", "#E5A2FF", "#73D7FF", "#F1F1F1",
+      "#B9B2C3", "#FFC1C8", "#B5ECCB", "#D8C4FF", "#B1C8FF", "#F0C1FF", "#9AE6FF", "#FFFFFF"
     ]
   }
 }
