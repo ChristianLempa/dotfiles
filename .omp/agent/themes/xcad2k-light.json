@@ -81,6 +81,8 @@
     "statusLineUntracked": "muted",
     "statusLineContext": "cyan",
     "statusLineCost": "yellow",
+    "statusLineSpend": "yellow",
+    "statusLineOutput": "blue",
     "statusLineSubagents": "magenta"
   },
   "terminal": {
