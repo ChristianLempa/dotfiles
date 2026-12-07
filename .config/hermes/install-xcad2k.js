@@ -16,11 +16,11 @@
   const themes = JSON.parse(localStorage.getItem(key) ?? '{}');
   if (!themes || typeof themes !== 'object' || Array.isArray(themes)) throw new Error('Unexpected Hermes theme registry format.');
   themes.xcad2k = {
-    name: 'xcad2k', label: 'xcad2k', description: 'Neutral work surfaces with xcad2k terminal colors',
-    colors: palette({ background: '#EFEFEF', foreground: '#303030', sidebar: '#E6E6E6', card: '#FAFAFA', input: '#FAFAFA', muted: '#555555', border: '#858585', primary: '#333333', onPrimary: '#FFFFFF', selection: '#D5D5D5', error: '#A22748', onError: '#FFFFFF' }),
-    darkColors: palette({ background: '#1D1D1D', foreground: '#D1D1D1', sidebar: '#171717', card: '#252525', input: '#171717', muted: '#A7A7A7', border: '#666666', primary: '#F1F1F1', onPrimary: '#1D1D1D', selection: '#424242', error: '#FFA0AA', onError: '#181320' }),
-    terminal: { foreground: '#333139', cursor: '#333333', selectionBackground: '#D5D5D5', black: '#222026', red: '#A22748', green: '#286343', yellow: '#755200', blue: '#254AB3', magenta: '#82369E', cyan: '#006783', white: '#333139', brightBlack: '#595460', brightRed: '#922341', brightGreen: '#205638', brightYellow: '#684700', brightBlue: '#204099', brightMagenta: '#712886', brightCyan: '#005B74', brightWhite: '#443F4D' },
-    darkTerminal: { foreground: '#F1F1F1', cursor: '#F1F1F1', selectionBackground: '#424242', black: '#A09AA9', red: '#FFA0AA', green: '#93D6AE', yellow: '#F0CB7B', blue: '#8CADFF', magenta: '#E5A2FF', cyan: '#73D7FF', white: '#F1F1F1', brightBlack: '#B9B2C3', brightRed: '#FFC1C8', brightGreen: '#B5ECCB', brightYellow: '#FFE2A4', brightBlue: '#B1C8FF', brightMagenta: '#F0C1FF', brightCyan: '#9AE6FF', brightWhite: '#FFFFFF' },
+    name: 'xcad2k', label: 'xcad2k', description: 'The Digital Life purple-to-cyan terminal colors',
+    colors: palette({ background: '#EFEFEF', foreground: '#303030', sidebar: '#E6E6E6', card: '#FAFAFA', input: '#FAFAFA', muted: '#555555', border: '#858585', primary: '#005B74', onPrimary: '#FFFFFF', selection: '#D5D5D5', error: '#7F399F', onError: '#FFFFFF' }),
+    darkColors: palette({ background: '#1D1D1D', foreground: '#D1D1D1', sidebar: '#171717', card: '#252525', input: '#171717', muted: '#A7A7A7', border: '#666666', primary: '#5AC8FF', onPrimary: '#1D1D1D', selection: '#515151', error: '#BA5AFF', onError: '#171717' }),
+    terminal: { foreground: '#333139', cursor: '#333333', selectionBackground: '#D5D5D5', black: '#222026', red: '#7D1ED0', green: '#5929C7', yellow: '#3928C3', blue: '#263BD1', magenta: '#205FB4', cyan: '#006783', white: '#333139', brightBlack: '#595460', brightRed: '#7F399F', brightGreen: '#6747AD', brightYellow: '#5143BF', brightBlue: '#3858BB', brightMagenta: '#3F68AC', brightCyan: '#005B74', brightWhite: '#443F4D' },
+    darkTerminal: { foreground: '#CCCCCC', cursor: '#FFFFFF', selectionBackground: '#515151', black: '#000000', red: '#A52AFF', green: '#7129FF', yellow: '#3D2AFF', blue: '#2B4FFF', magenta: '#2883FF', cyan: '#28B9FF', white: '#CFCFCF', brightBlack: '#2F2F2F', brightRed: '#BA5AFF', brightGreen: '#905AFF', brightYellow: '#685AFF', brightBlue: '#5C78FF', brightMagenta: '#5EA2FF', brightCyan: '#5AC8FF', brightWhite: '#FFFFFF' },
   };
   localStorage.setItem(key, JSON.stringify(themes));
   return 'xcad2k installed. Reopen Hermes Desktop and select xcad2k in Settings > Appearance > Theme.';

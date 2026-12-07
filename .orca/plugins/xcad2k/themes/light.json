@@ -8,7 +8,7 @@
     "--card-foreground": "#303030",
     "--popover": "#FAFAFA",
     "--popover-foreground": "#303030",
-    "--primary": "#333333",
+    "--primary": "#005B74",
     "--primary-foreground": "#FFFFFF",
     "--secondary": "#DADADA",
     "--secondary-foreground": "#303030",
@@ -18,7 +18,7 @@
     "--accent-foreground": "#303030",
     "--border": "#B0B0B0",
     "--input": "#B0B0B0",
-    "--ring": "#333333",
+    "--ring": "#006783",
     "--sidebar": "#E6E6E6",
     "--sidebar-foreground": "#303030",
     "--sidebar-border": "#B0B0B0",
@@ -37,13 +37,13 @@
         "storage"
       ],
       "settings": {
-        "foreground": "#82369E"
+        "foreground": "#7D1ED0"
       }
     },
     {
       "scope": "string",
       "settings": {
-        "foreground": "#673BB3"
+        "foreground": "#6747AD"
       }
     },
     {
@@ -52,7 +52,7 @@
         "constant.language"
       ],
       "settings": {
-        "foreground": "#82369E"
+        "foreground": "#7D1ED0"
       }
     },
     {
@@ -73,7 +73,7 @@
         "meta.object-literal.key"
       ],
       "settings": {
-        "foreground": "#254AB3"
+        "foreground": "#3858BB"
       }
     },
     {

@@ -2,8 +2,8 @@
   "manifestVersion": 2,
   "id": "xcad2k",
   "name": "xcad2k",
-  "version": "0.1.0",
-  "description": "Light and dark xcad2k app and terminal themes.",
+  "version": "0.2.0",
+  "description": "Light and dark xcad2k app and terminal themes inspired by The Digital Life.",
   "author": {
     "name": "Christian Lempa"
   },

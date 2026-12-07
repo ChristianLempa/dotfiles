@@ -8,7 +8,7 @@
     "--card-foreground": "#D1D1D1",
     "--popover": "#252525",
     "--popover-foreground": "#D1D1D1",
-    "--primary": "#F1F1F1",
+    "--primary": "#5AC8FF",
     "--primary-foreground": "#1D1D1D",
     "--secondary": "#292929",
     "--secondary-foreground": "#D1D1D1",
@@ -18,7 +18,7 @@
     "--accent-foreground": "#D1D1D1",
     "--border": "#3C3C3C",
     "--input": "#3C3C3C",
-    "--ring": "#F1F1F1",
+    "--ring": "#28B9FF",
     "--sidebar": "#171717",
     "--sidebar-foreground": "#D1D1D1",
     "--sidebar-border": "#3C3C3C",
@@ -37,13 +37,13 @@
         "storage"
       ],
       "settings": {
-        "foreground": "#E5A2FF"
+        "foreground": "#BA5AFF"
       }
     },
     {
       "scope": "string",
       "settings": {
-        "foreground": "#C29AFF"
+        "foreground": "#905AFF"
       }
     },
     {
@@ -52,7 +52,7 @@
         "constant.language"
       ],
       "settings": {
-        "foreground": "#E5A2FF"
+        "foreground": "#BA5AFF"
       }
     },
     {
@@ -61,7 +61,7 @@
         "support.function"
       ],
       "settings": {
-        "foreground": "#73D7FF"
+        "foreground": "#5AC8FF"
       }
     },
     {
@@ -73,7 +73,7 @@
         "meta.object-literal.key"
       ],
       "settings": {
-        "foreground": "#8CADFF"
+        "foreground": "#5C78FF"
       }
     },
     {
