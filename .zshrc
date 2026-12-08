@@ -18,6 +18,35 @@ eval "$(starship init zsh)"
 # Load Direnv
 eval "$(direnv hook zsh)"
 
+# Load zen-alias only for the trusted OEM Portal checkout.
+if [[ -r "$HOME/.local/share/zsh/plugins/zen-alias/zen-alias.plugin.zsh" ]]; then
+    () {
+        local original_cd="${functions[cd]-}"
+        source "$HOME/.local/share/zsh/plugins/zen-alias/zen-alias.plugin.zsh"
+        unfunction cd
+        [[ -n "$original_cd" ]] && functions[cd]="$original_cd"
+    }
+
+    _oemie_dev_start() { docker compose -f dev.compose.yaml up --remove-orphans "$@"; }
+    _oemie_dev_stop() { docker compose -f dev.compose.yaml down "$@"; }
+    _oemie_report() { python3 "$HOME/.agents/skills/jira/oemie-report.py" "$@"; }
+
+    _oemie_zen_aliases() {
+        local project="$HOME/Projects/sophos-internal/esg.oem.portal"
+        if [[ "$PWD" == "$project" && -f .aliases && -O .aliases && ! -L .aliases ]]; then
+            zen_alias >/dev/null
+            _oemie_aliases_loaded=1
+        elif [[ -n "${_oemie_aliases_loaded-}" ]]; then
+            unalias oemie-report dev-start dev-stop 2>/dev/null
+            unset _oemie_aliases_loaded
+        fi
+    }
+
+    autoload -Uz add-zsh-hook
+    add-zsh-hook chpwd _oemie_zen_aliases
+    _oemie_zen_aliases
+fi
+
 # Load zoxide
 eval "$(zoxide init zsh)"
 
