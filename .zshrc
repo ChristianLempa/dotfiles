@@ -27,11 +27,9 @@ if [[ -r "$HOME/.local/share/zsh/plugins/zen-alias/zen-alias.plugin.zsh" ]]; the
         [[ -n "$original_cd" ]] && functions[cd]="$original_cd"
     }
 
-    _oemie_dev_start() { docker compose -f dev.compose.yaml up --remove-orphans "$@"; }
-    _oemie_dev_stop() { docker compose -f dev.compose.yaml down "$@"; }
-    _oemie_report() { python3 "$HOME/.agents/skills/jira/oemie-report.py" "$@"; }
-
     _oemie_zen_aliases() {
+        # zen-alias uses *( ) to trim leading spaces.
+        setopt localoptions kshglob
         local project="$HOME/Projects/sophos-internal/esg.oem.portal"
         if [[ "$PWD" == "$project" && -f .aliases && -O .aliases && ! -L .aliases ]]; then
             zen_alias >/dev/null
